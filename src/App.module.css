@@ -1,0 +1,49 @@
+﻿.page {
+  display: grid;
+  align-items: start;
+  gap: 1.5rem;
+  width: min(calc(100% - 3rem), 77.5rem);
+  margin: 1.5rem auto 3rem;
+}
+
+.title {
+  margin: 0;
+  padding: 1.625rem 1rem 0.625rem;
+  font-size: clamp(1.5rem, 6.4vw, 1.875rem);
+  font-weight: 600;
+  line-height: 1.2;
+  text-align: center;
+}
+
+.builder {
+  container: builder / inline-size;
+  min-width: 0;
+}
+
+@media (width >= 48rem) {
+  .title {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+}
+
+@media (width >= 72rem) {
+  .page {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 33.5%);
+    gap: 1.875rem;
+    margin-top: 3.125rem;
+  }
+}
+
+@media (width < 48rem) {
+  .page {
+    width: 100%;
+    margin: 0;
+    gap: 0;
+  }
+}

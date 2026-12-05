@@ -1,0 +1,64 @@
+@font-face {
+  font-family: Poppins;
+  src: url('../assets/fonts/poppins-400.woff2') format('woff2');
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: Poppins;
+  src: url('../assets/fonts/poppins-500.woff2') format('woff2');
+  font-weight: 500;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: Poppins;
+  src: url('../assets/fonts/poppins-600.woff2') format('woff2');
+  font-weight: 600;
+  font-display: swap;
+}
+
+:root {
+  font-family: Poppins, Arial, sans-serif;
+  color: var(--color-text);
+  background: var(--color-page);
+  --color-page: #fdfdfe;
+  --color-panel: #ebf1fc;
+  --color-card: #fff;
+  --color-text: #17181a;
+  --color-muted: #505154;
+  --color-divider: #858a92;
+  --color-accent: #4d2bde;
+  --color-selection: #886aff;
+  --color-link: #1515dc;
+  --color-compare-price: #dc3523;
+  --color-chip-border: #dedee1;
+  --color-chip-selected-border: #45c8b0;
+  --color-chip-selected-background: #f1fbf8;
+  --color-control: #eef2f5;
+  --color-control-icon: #4b5661;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: default;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 3px;
+}

@@ -1,0 +1,39 @@
+{
+  "plan": [
+    {
+      "id": "cam-unlimited",
+      "name": "Cam Unlimited",
+      "quantity": 1,
+      "priceCents": 999,
+      "compareAtCents": 1299,
+      "billingPeriod": "mo"
+    }
+  ],
+  "sensors": [
+    {
+      "id": "motion-sensor",
+      "name": "Wyze Sense Motion Sensor",
+      "image": "motion-sensor.webp",
+      "quantity": 2,
+      "priceCents": 2999
+    },
+    {
+      "id": "sense-hub",
+      "name": "Wyze Sense Hub",
+      "image": "sense-hub.webp",
+      "quantity": 1,
+      "priceCents": 0,
+      "compareAtCents": 2992,
+      "required": true
+    }
+  ],
+  "protection": [
+    {
+      "id": "microsd-256gb",
+      "name": "Wyze MicroSD Card (256GB)",
+      "image": "microsd-256gb.webp",
+      "quantity": 2,
+      "priceCents": 2098
+    }
+  ]
+}

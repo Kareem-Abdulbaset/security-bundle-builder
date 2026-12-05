@@ -1,0 +1,384 @@
+.panel {
+  --review-border: #c6ced9;
+  --review-muted: #626e7c;
+  --review-green: #087d6b;
+  align-self: start;
+  min-width: 0;
+  padding: 0.75rem 1.25rem 1.75rem;
+  border-radius: 0.6875rem 0.6875rem 0.6875rem 0;
+  background: var(--color-panel);
+  font-size: 0.8125rem;
+  line-height: 1.25;
+}
+
+.kicker {
+  margin: 0 0 1.25rem -0.3125rem;
+  color: var(--color-muted);
+  font-size: 0.75rem;
+  letter-spacing: 0.11em;
+  text-transform: uppercase;
+}
+
+.header {
+  padding-bottom: 0.625rem;
+}
+
+.header h2 {
+  margin: 0 0 0.25rem;
+  font-size: 1.3125rem;
+  line-height: 1.25;
+  font-weight: 600;
+}
+
+.header p {
+  margin: 0;
+  color: var(--color-muted);
+  font-size: 0.8125rem;
+  line-height: 1.4;
+  letter-spacing: 0.02em;
+}
+
+.group,
+.shipping {
+  padding: 0.75rem 0 0.625rem;
+  border-top: 1px solid var(--review-border);
+}
+
+.group h3 {
+  margin: 0 0 0.5rem;
+  color: var(--review-muted);
+  font-size: 0.6875rem;
+  font-weight: 400;
+  text-transform: uppercase;
+}
+
+.planPrefix,
+.returns {
+  display: none;
+}
+
+.items {
+  display: grid;
+  gap: 0.55rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.item {
+  display: grid;
+  grid-template-columns: 2.4375rem minmax(0, 1fr) auto minmax(3rem, auto);
+  align-items: center;
+  gap: 0.625rem;
+}
+
+.thumbnail {
+  display: grid;
+  place-items: center;
+  width: 2.4375rem;
+  height: 2.4375rem;
+  border-radius: 0.3125rem;
+  background: var(--color-card);
+}
+
+.thumbnail img {
+  width: 85%;
+  height: 85%;
+  object-fit: contain;
+}
+
+.itemName {
+  overflow-wrap: anywhere;
+}
+
+.itemDetail,
+.variant {
+  display: block;
+}
+
+.variant {
+  margin-top: 0.125rem;
+  color: var(--review-muted);
+  font-size: 0.6875rem;
+}
+
+.controls {
+  justify-self: end;
+}
+
+.prices {
+  display: grid;
+  justify-items: end;
+  gap: 0.0625rem;
+  color: var(--color-accent);
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+  white-space: nowrap;
+}
+
+.prices del,
+.total del {
+  color: var(--review-muted);
+  font-weight: 400;
+}
+
+.prices span {
+  text-transform: uppercase;
+}
+
+.plan,
+.shipping {
+  display: flex;
+  align-items: center;
+  gap: 0.625rem;
+}
+
+.plan .prices,
+.shipping .prices {
+  margin-left: auto;
+}
+
+.plan {
+  justify-content: space-between;
+}
+
+.planName {
+  display: flex;
+  align-items: center;
+  gap: 0.1875rem;
+  font-size: 0.9375rem;
+  font-weight: 600;
+}
+
+.planName svg {
+  flex: none;
+}
+
+.planName strong {
+  color: var(--color-accent);
+  font-weight: inherit;
+}
+
+.plan .prices span {
+  text-transform: none;
+}
+
+.shipping .thumbnail {
+  color: #00a48e;
+}
+
+.totals {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin: 0.125rem 0 0.6875rem;
+}
+
+.guarantee {
+  display: grid;
+  place-items: center;
+  flex: none;
+  color: var(--color-accent);
+}
+
+.guarantee svg {
+  transform: rotate(-12deg);
+}
+
+.amounts {
+  display: grid;
+  justify-items: end;
+  gap: 0.4375rem;
+}
+
+.financing {
+  padding: 0.125rem 0.5rem;
+  border-radius: 0.1875rem;
+  background: var(--color-accent);
+  color: white;
+  font-size: 0.6875rem;
+}
+
+.total {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: flex-end;
+  gap: 0 0.5rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.total del {
+  font-size: 1rem;
+}
+
+.total output {
+  color: var(--color-accent);
+  font-size: 1.4375rem;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.savings {
+  margin: 0 0 0.25rem;
+  color: var(--review-green);
+  font-size: 0.6875rem;
+  font-weight: 500;
+  text-align: center;
+}
+
+.checkout {
+  display: block;
+  width: 100%;
+  min-height: 2.875rem;
+  padding: 0.5rem 0.75rem;
+  border: 0;
+  border-radius: 0.25rem;
+  background: #4929c9;
+  color: white;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.checkout:hover {
+  background: #3820a2;
+}
+
+.save {
+  display: block;
+  min-height: 2.25rem;
+  margin: 0 auto;
+  padding: 0.25rem 0.5rem;
+  border: 0;
+  background: transparent;
+  color: var(--color-muted);
+  font-style: italic;
+  text-decoration: underline;
+  text-underline-offset: 0.125rem;
+}
+
+.toastRegion {
+  position: fixed;
+  z-index: 10;
+  inset-inline: 0.875rem;
+  bottom: calc(1.25rem + env(safe-area-inset-bottom, 0px));
+  display: flex;
+  justify-content: center;
+  pointer-events: none;
+}
+
+.toast {
+  max-width: 24rem;
+  margin: 0;
+  padding: 0.75rem 1rem;
+  border-radius: 0.5rem;
+  background: #3820a2;
+  color: white;
+  box-shadow: 0 0.375rem 1.375rem rgb(23 24 26 / 18%);
+  font-size: 0.875rem;
+  font-weight: 500;
+  line-height: 1.4;
+  text-align: center;
+}
+
+@media (width >= 72rem) {
+  .panel {
+    padding: 0.875rem 1.375rem 1.75rem;
+  }
+
+  .group,
+  .shipping {
+    padding-block: 0.8125rem 0.75rem;
+  }
+
+  .item {
+    grid-template-columns: 2.625rem minmax(0, 1fr) auto minmax(3rem, auto);
+  }
+
+  .thumbnail {
+    width: 2.625rem;
+    height: 2.625rem;
+  }
+}
+
+@media (48rem <= width < 72rem) {
+  .panel {
+    display: grid;
+    grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+    gap: 0.75rem clamp(1.25rem, 4vw, 2.5rem);
+    padding: 1.25rem clamp(1.25rem, 4vw, 2rem) 1.5rem;
+  }
+
+  .kicker {
+    grid-column: 1 / -1;
+    margin: 0;
+  }
+
+  .totals {
+    display: grid;
+    margin: 0 0 0.875rem;
+  }
+
+  .assurance {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+  }
+
+  .returns {
+    display: block;
+    color: var(--color-muted);
+  }
+
+  .returns h3 {
+    margin: 0 0 0.375rem;
+    color: var(--color-text);
+    font-size: 0.875rem;
+    font-weight: 600;
+  }
+
+  .returns p {
+    margin: 0;
+    line-height: 1.4;
+  }
+
+  .amounts {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+  }
+}
+
+@media (width < 48rem) {
+  .panel {
+    border-radius: 0;
+    padding-inline: 1rem;
+  }
+
+  .kicker {
+    margin: 0 0 1rem;
+  }
+
+  .planPrefix {
+    display: inline;
+  }
+}
+
+@media (max-width: 24rem) {
+  .panel {
+    padding-inline: 0.875rem;
+  }
+
+  .item {
+    grid-template-columns: 2rem minmax(0, 1fr) auto minmax(2.75rem, auto);
+    gap: 0.375rem;
+  }
+
+  .thumbnail {
+    width: 2rem;
+    height: 2rem;
+  }
+}

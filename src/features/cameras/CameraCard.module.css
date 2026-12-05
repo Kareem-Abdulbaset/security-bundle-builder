@@ -1,0 +1,274 @@
+.card {
+  display: grid;
+  grid-template-columns: minmax(0, var(--media-width, 32.5%)) minmax(0, 1fr);
+  gap: 0.625rem;
+  min-height: 10.3125rem;
+  padding: 0.4375rem 0.625rem;
+  border: 2px solid transparent;
+  border-radius: 0.6875rem;
+  background: var(--color-card);
+}
+
+.card[data-selected='true'] {
+  border-color: var(--color-selection);
+}
+
+.card[data-product='floodlight-v2'],
+.card[data-product='duo-doorbell'],
+.card[data-product='battery-cam-pro'] {
+  --media-width: 30.5%;
+  --image-width: 6.375rem;
+  --image-height: 6.125rem;
+}
+
+.card[data-product='floodlight-v2'],
+.card[data-product='duo-doorbell'] {
+  min-height: 11.25rem;
+}
+
+.card[data-product='battery-cam-pro'] {
+  --image-width: 5.125rem;
+  --image-height: 5.125rem;
+  --price-inset: 1.25rem;
+  min-height: 10.75rem;
+}
+
+.card[data-product='cam-v4'] {
+  --image-width: 5.125rem;
+  --image-height: 4.25rem;
+}
+
+.card[data-product='pan-v3'] {
+  --image-width: 4.75rem;
+  --image-height: 5.75rem;
+  --price-inset: 0.9375rem;
+}
+
+.card[data-product='floodlight-v2'] {
+  --price-inset: 1.25rem;
+}
+
+.card[data-product='duo-doorbell'] {
+  --image-width: 5.25rem;
+  --price-inset: 1.5625rem;
+}
+
+.media {
+  position: relative;
+  display: grid;
+  min-width: 0;
+  place-items: center;
+}
+
+.productImage {
+  display: block;
+  width: var(--image-width, 5.75rem);
+  max-width: 100%;
+  height: var(--image-height, 5.75rem);
+  object-fit: contain;
+}
+
+.card:not([data-product='battery-cam-pro']) .productImage {
+  transform: translateX(-0.25rem);
+}
+
+.badge {
+  position: absolute;
+  z-index: 1;
+  top: 0.125rem;
+  left: 0;
+  padding: 0.125rem 0.4375rem;
+  border-radius: 1rem;
+  background: var(--color-accent);
+  color: white;
+  font-size: 0.6875rem;
+  font-weight: 500;
+  line-height: 1rem;
+  white-space: nowrap;
+}
+
+.details {
+  align-self: center;
+  min-width: 0;
+}
+
+.card:not([data-product='battery-cam-pro']) .details {
+  transform: translateY(-0.125rem);
+}
+
+.name {
+  margin: 0 0 0.375rem;
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 1.375rem;
+}
+
+.description {
+  margin: 0;
+  color: var(--color-muted);
+  font-size: 0.75rem;
+  line-height: 1.0625rem;
+  letter-spacing: 0.015em;
+}
+
+.description a {
+  color: var(--color-link);
+  text-decoration: underline;
+  white-space: nowrap;
+}
+
+.card[data-product='duo-doorbell'] .description,
+.card[data-product='battery-cam-pro'] .description {
+  max-width: 13.125rem;
+}
+
+.variants {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.375rem;
+  margin-top: 0.625rem;
+}
+
+.variant {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.25rem;
+  padding: 0.125rem 0.375rem;
+  min-height: 1.6875rem;
+  border: 1px solid var(--color-chip-border);
+  border-radius: 0.125rem;
+  background: var(--color-card);
+  font-size: 0.625rem;
+  line-height: 1rem;
+  letter-spacing: 0.015em;
+  white-space: nowrap;
+}
+
+.variant[data-highlighted='true'] {
+  border-color: var(--color-chip-selected-border);
+  background: var(--color-chip-selected-background);
+}
+
+.variant img {
+  display: block;
+  object-fit: contain;
+}
+
+.purchase {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.375rem;
+  min-height: 2.25rem;
+  margin-top: 0.4375rem;
+  padding-left: 0.3125rem;
+}
+
+.card[data-product='battery-cam-pro'] .variants {
+  margin-top: 0.5rem;
+}
+
+.card[data-product='battery-cam-pro'] .purchase {
+  min-height: 2rem;
+}
+
+.prices {
+  display: grid;
+  justify-items: end;
+  color: var(--color-muted);
+  font-size: 0.9375rem;
+  line-height: 1.1875rem;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+  padding-right: var(--price-inset, 0);
+}
+
+.prices del {
+  color: var(--color-compare-price);
+  text-decoration-thickness: 1px;
+}
+
+@media (64rem <= width < 72rem) {
+  .card[data-product] {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: 7.5rem 1fr;
+    gap: 0.5rem;
+    padding: 0.5rem;
+  }
+
+  .card[data-product] .productImage {
+    width: min(100%, var(--image-width, 5.75rem));
+    transform: none;
+  }
+
+  .card[data-product] .details {
+    display: flex;
+    flex-direction: column;
+    align-self: stretch;
+    transform: none;
+  }
+
+  .name {
+    font-size: 0.875rem;
+    line-height: 1.25;
+  }
+
+  .variants {
+    gap: 0.1875rem;
+  }
+
+  .variant {
+    gap: 0.1875rem;
+    min-height: 1.5rem;
+    padding-inline: 0.15625rem;
+  }
+
+  .variant img {
+    width: 0.875rem;
+    height: 0.875rem;
+  }
+
+  .card[data-product] .purchase {
+    min-height: 1.75rem;
+    margin-top: auto;
+    padding: 0.5rem 0 0;
+  }
+
+  .prices {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: 0 0.25rem;
+    padding-right: 0;
+    font-size: 0.6875rem;
+    line-height: 1.25;
+  }
+}
+
+@media (max-width: 33rem) {
+  .card {
+    grid-template-columns: minmax(0, 27%) minmax(0, 1fr);
+  }
+
+  .prices {
+    padding-right: 0;
+  }
+}
+
+@media (max-width: 23rem) {
+  .card {
+    gap: 0.5rem;
+    padding-inline: 0.4375rem;
+  }
+
+  .variant {
+    gap: 0.125rem;
+    padding-inline: 0.1875rem;
+  }
+
+  .variant img {
+    width: 1rem;
+    height: 1rem;
+  }
+}
